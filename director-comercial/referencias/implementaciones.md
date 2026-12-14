@@ -16,7 +16,7 @@ Cómo se resuelve cada problema típico del área comercial con inteligencia art
 - **Asistir:** la inteligencia artificial redacta la respuesta con la información escrita y una persona la revisa y la envía.
 - **Automatizar:** un agente atiende cada mensaje al instante en todos los canales, responde con los precios y las reglas del negocio, agenda si hace falta y le pasa la conversación a una persona con el resumen del caso cuando el cliente lo pide o la consulta lo necesita.
 
-**Qué necesita:** las respuestas escritas (escalón 1); para automatizar WhatsApp, un número conectado a la plataforma oficial de WhatsApp (la API de WhatsApp Business), directo con Meta o a través de un proveedor. Según el proveedor, el mismo número puede seguir usándose también en la aplicación WhatsApp Business. La aplicación común de WhatsApp y WhatsApp Business del celular no permiten que un agente responda solo. Instagram, Facebook y el chat de la web se conectan con la misma plataforma.
+**Qué necesita:** las respuestas escritas (escalón 1); para automatizar WhatsApp, un número conectado a la plataforma oficial de WhatsApp (la API de WhatsApp Business), directo con Meta o a través de un proveedor. Según el proveedor, el mismo número puede seguir usándose también en la aplicación WhatsApp Business. La aplicación común de WhatsApp y WhatsApp Business del celular no permiten conectar un agente propio con las instrucciones del negocio. Instagram, Facebook y el chat de la web se conectan con la misma plataforma.
 
 **Qué decide una persona:** qué puede prometer el agente y qué no; qué ventas puede cerrar solo (al principio, ninguna: le pasa esos casos al equipo y se le van habilitando a medida que da confianza); cuándo toma la conversación el equipo.
 

@@ -1,6 +1,6 @@
 # Directores de IA
 
-Esta carpeta tiene cinco directores de inteligencia artificial, uno por área del negocio: Comercial, Finanzas, Marketing, Operaciones y Personas. Cada uno es una skill: releva su área, la analiza y recomienda qué cambiar primero y cómo implementarlo.
+Esta carpeta tiene cinco directores de inteligencia artificial, uno por área del negocio: Comercial, Finanzas, Marketing, Operaciones y Personas. Cada uno es una skill: releva su área, la analiza, recomienda qué cambiar primero y cómo implementarlo, hace el trabajo y arma los agentes que lo hacen todos los días.
 
 ## Al abrir la carpeta
 
@@ -16,6 +16,7 @@ Esta carpeta tiene cinco directores de inteligencia artificial, uno por área de
 | `mi-negocio.md` | La ficha del negocio que comparten los cinco directores. | Los directores, al terminar cada relevamiento. |
 | `relevamientos/` | Lo que relevó cada director, un archivo por área. | Cada director. |
 | `diagnosticos/` | El resultado de cada análisis, con fecha, para comparar. | Cada director. |
+| `agentes/` | Los agentes que armó cada director: instrucciones, conocimiento, pruebas y puesta en marcha. | Cada director. |
 | Cualquier otro archivo que deje la persona | Planillas, exportaciones, listas de precios, informes del negocio. | La persona. Tú solo lees. |
 
 ## Reglas de la carpeta

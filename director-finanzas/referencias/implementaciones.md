@@ -116,7 +116,7 @@ Cómo se resuelve cada problema típico de la administración y las finanzas con
 - **Asistir:** la inteligencia artificial cruza extractos con ventas y facturas, une los cobros de cada medio de pago y deja solo la lista corta de lo que no coincide, con su motivo probable.
 - **Automatizar:** el cruce corre todos los días con los movimientos nuevos y la lista de diferencias llega cada mañana.
 
-**Qué necesita:** los extractos (descarga del home banking, o API si el banco la ofrece) y los cobros de cada medio de pago.
+**Qué necesita:** los extractos (descarga de la banca en línea, o API si el banco la ofrece) y los cobros de cada medio de pago.
 
 **Qué decide una persona:** la administración resuelve cada diferencia. El sistema no modifica la contabilidad.
 
@@ -132,13 +132,13 @@ Cómo se resuelve cada problema típico de la administración y las finanzas con
 
 **Por escalón:**
 - **Ordenar:** lo que entra, lo que sale y los compromisos futuros (sueldos, impuestos, proveedores, cuotas) en un solo lugar.
-- **Controlar:** la caja de la semana y la proyección de las próximas 4 a 8 semanas.
+- **Controlar:** la caja de la semana y la proyección de las próximas 13 semanas.
 - **Asistir:** la inteligencia artificial arma el tablero y responde preguntas sobre los números al momento ("¿cuánto le debemos a proveedores?", "¿cómo cerró el mes?").
 - **Automatizar:** la caja se actualiza todos los días, el resumen llega cada lunes y hay un aviso si se viene un faltante.
 
 **Qué decide una persona:** qué se paga y cuándo. El sistema no hace pagos ni balances legales.
 
-**Esta semana, sin comprar nada:** armar una planilla con las próximas 8 semanas: lo que se espera cobrar y lo que hay que pagar.
+**Esta semana, sin comprar nada:** armar una planilla con las próximas 13 semanas: lo que se espera cobrar y lo que hay que pagar.
 
 ---
 

@@ -1,14 +1,14 @@
 # Directores de IA
 
-Cinco directores de inteligencia artificial, uno por cada área de tu negocio. Ninguno te recomienda nada antes de entender cómo funciona hoy su área por dentro. Recién ahí te dice qué cambiar primero, cuánto vale cada cambio y cómo implementarlo.
+Cinco directores de inteligencia artificial, uno por cada área de tu negocio. Ninguno te recomienda nada antes de entender cómo funciona hoy su área por dentro. Recién ahí te dice qué cambiar primero, cuánto vale cada cambio y cómo implementarlo. Y no se queda en el consejo: hace el trabajo con tus datos y te deja armados los agentes de inteligencia artificial que lo hacen todos los días.
 
-| Director | Qué releva antes de recomendar |
-|---|---|
-| [Comercial](director-comercial/SKILL.md) | El recorrido de la venta, de la consulta al cobro |
-| [Finanzas](director-finanzas/SKILL.md) | Los costos, los precios y el margen real |
-| [Marketing](director-marketing/SKILL.md) | A quién le vendes y por qué te compran |
-| [Operaciones](director-operaciones/SKILL.md) | Cada proceso, paso a paso |
-| [Personas](director-personas/SKILL.md) | Quién hace qué y cuánto tarda |
+| Director | Qué releva antes de recomendar | Los agentes que te arma |
+|---|---|---|
+| [Comercial](director-comercial/SKILL.md) | El recorrido de la venta, de la consulta al cobro | Atención y ventas: responde al instante a cualquier hora, entiende qué necesita cada persona, agenda y hace el seguimiento |
+| [Finanzas](director-finanzas/SKILL.md) | Los costos, los precios y el margen real | Conciliación, cobranza y caja: cruza el banco, prepara cada reclamo y te avisa antes de quedarte sin caja |
+| [Marketing](director-marketing/SKILL.md) | A quién le vendes y por qué te compran | Competencia y contenido: estudia a tus competidores y arma el contenido de la semana |
+| [Operaciones](director-operaciones/SKILL.md) | Cada proceso, paso a paso | Seguimiento de pedidos y proveedores: avisa antes de que algo falle |
+| [Personas](director-personas/SKILL.md) | Quién hace qué y cuánto tarda | Formación y equipo: forma a cada persona nueva y responde las dudas del equipo |
 
 ## Cómo trabaja cada director
 
@@ -17,6 +17,7 @@ Cinco directores de inteligencia artificial, uno por cada área de tu negocio. N
 3. **Lo analiza con un método de consultoría:** qué tipo de problema es cada cosa que encontró, cómo está el área en seis indicadores y cuánto te cuesta cada problema por mes, con tus números.
 4. **Te da las 3 mejoras que conviene hacer primero**, ordenadas por impacto y facilidad. Cada una con cómo funciona, qué herramientas necesitas, si se pueden conectar o requieren un paso manual, cuántas horas o cuánto dinero cambia, y qué puedes hacer esta semana sin comprar nada.
 5. **Si eliges una, te arma el paso a paso** para implementarla.
+6. **Hace el trabajo o te deja el agente armado.** Con tus archivos hace hoy el trabajo de ese agente (concilia el extracto, analiza a la competencia, revisa los pedidos abiertos). Si quieres que salga solo todas las semanas, te arma el agente con tus datos, lo prueba con situaciones reales antes de entregártelo y te dice cómo ponerlo en marcha.
 
 Los cinco comparten la ficha de tu negocio: lo que le cuentas a uno, los demás ya lo saben.
 
@@ -67,7 +68,7 @@ Por el área que hoy más te preocupa. Cada director, al terminar, te sugiere cu
 
 | Lugar | Para qué sirve |
 |---|---|
-| `director-*/` | Cada director: sus instrucciones (`SKILL.md`), el método de análisis y las implementaciones de su área (`referencias/`). |
+| `director-*/` | Cada director: sus instrucciones (`SKILL.md`), el método de análisis, las implementaciones de su área y los agentes que arma (`referencias/`). |
 | `zips/` | Los directores como skills comprimidas, para subirlas a Claude o ChatGPT. |
 | `para-chat/` | Cada director en un solo archivo, para adjuntarlo en un chat. |
 | `mi-negocio.md` | La ficha de tu negocio que comparten los cinco. La completan ellos. |

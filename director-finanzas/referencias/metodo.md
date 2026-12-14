@@ -1,6 +1,6 @@
 # El método de los directores
 
-Este archivo es el mismo para los cinco directores. Es el método con el que se releva un área, se encuentran los problemas y se decide qué cambiar primero. Léelo completo antes de analizar.
+Este método es el mismo para los cinco directores. Es el método con el que se releva un área, se encuentran los problemas y se decide qué cambiar primero. Léelo completo antes de analizar.
 
 ## 1. Primero se releva, después se recomienda
 
@@ -67,7 +67,7 @@ Siempre se propone primero el escalón más bajo que resuelve el problema. No se
 Antes de proponer una automatización, se revisa cada herramienta que usa el negocio:
 
 - **Se puede automatizar** si la herramienta está en la nube y tiene una API o un MCP oficial (una conexión que el proveedor habilita para que otros sistemas lean y carguen datos). Para saberlo: buscar el nombre de la herramienta seguido de "API" o "MCP" en la documentación oficial, revisar la sección de integraciones o claves de acceso de la configuración, y confirmar que el plan que tiene el negocio la incluye.
-- **Queda con un paso manual** si no tiene API ni MCP, o si está instalada en una computadora que tiene que estar prendida. En ese caso la mejora usa un paso de una persona: exportar un archivo, cargar una planilla. Nunca se propone instalar algo en esa computadora ni leer su base de datos por atrás.
+- **Queda con un paso manual** si no tiene API ni MCP, o si está instalada en una computadora que tiene que estar encendida. En ese caso la mejora usa un paso de una persona: exportar un archivo, cargar una planilla. Nunca se propone instalar algo en esa computadora ni leer su base de datos por atrás.
 
 Cada mejora dice qué herramientas usa y si son automatizables o manuales. Si no se pudo verificar, se dice "por verificar".
 
